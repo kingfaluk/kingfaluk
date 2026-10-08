@@ -1,61 +1,163 @@
 # Hi, I'm Kiberu Faluk 👋
 
-I'm a passionate and versatile software developer with a strong focus on **full-stack web development**, **mobile app development**, and **AI-powered solutions**. My goal is to build scalable, efficient, and user-friendly applications that empower businesses and individuals.
+### AI Automation Engineer | AI Agent Developer | Machine Learning Enthusiast | Full-Stack Software Developer
 
-- 👨‍💻 I specialize in **Laravel**, **Django**, **Vue.js**, **React**, **Livewire**, and **Flutter**.
-- 🌱 Currently expanding my knowledge in **AI**, **machine learning**, and **data analysis**.
-- 💞️ Open to collaborations on **full-stack web development**, **mobile app projects**, and **AI-driven solutions**.
-- 📫 Reach me at:
-  - Email: [kiberufaluk6@gmail.com](mailto:kiberufaluk6@gmail.com)
-  - WhatsApp: +256760031464
+🚀 **Founder / Software Developer at [KODATA LTD](https://kodataltd.org)**
 
----
+I'm a software developer and technology innovator specializing in **AI automation, intelligent AI agents, machine learning, full-stack web development, and mobile application development**.
 
-## 🚀 Skills & Technologies
+My passion is building intelligent, scalable, and practical digital solutions that help businesses automate operations, improve productivity, reduce manual work, and make smarter decisions.
 
-### **Frontend Development**
-- **Vue.js**, **React**, **Livewire**
-- **HTML**, **CSS**, **JavaScript**, **Bootstrap**, **TailwindCSS**
-
-### **Backend Development**
-- **Laravel**, **Django**, **PHP**, **Node.js**, **Python**
-
-### **Mobile App Development**
-- **Flutter** (Cross-platform iOS & Android development)
-
-### **Databases**
-- **MySQL**, **SQLite**, **PostgreSQL**, **MongoDB**
-
-### **Other Technologies**
-- **Python**, **AI & Machine Learning**, **Computer Vision**
+Through **KODATA LTD**, I focus on delivering modern software solutions, AI-powered systems, business automation, and custom applications for organizations and individuals.
 
 ---
 
-## 🛠️ Projects & Collaborations
+## 🤖 AI, Automation & Intelligent Systems
 
-### **Web Applications**
-- [**Opdpool.com**](https://www.opdpool.com) - A **beats streaming platform** for discovering and streaming high-quality music tracks.
-- [**Hostherb.com**](https://www.hostherb.com) - A **web hosting platform** providing reliable hosting solutions for websites and applications.
-- [**Japansilkampi.com**](https://www.japansilkampi.com) - A site for showcasing and selling Japanese goods.
-- [**Waahaug.com**](https://www.waahaug.com) - A community-driven platform for event listings and services.
+My primary areas of interest and development include:
 
-### **Mobile Apps**
-- [**RealDatin**](https://play.google.com/store/apps/details?id=com.realdatin) - A mobile app available on Google Play and the Apple App Store for real-time dating and networking.
+- **AI Agents:** Building intelligent assistants and autonomous AI workflows that can perform tasks, interact with systems, and support business operations.
+- **AI Automation:** Automating repetitive business processes, communication, reporting, and operational workflows.
+- **Machine Learning:** Developing data-driven applications, predictive models, and intelligent decision-support systems.
+- **Generative AI:** Integrating large language models (LLMs) into applications and business platforms.
+- **AI-Powered Applications:** Developing smart web and mobile applications using AI capabilities.
+- **Computer Vision:** Exploring intelligent image processing, recognition, and visual analysis.
+- **API & System Integration:** Connecting AI models, business software, and external services to create automated workflows.
 
-### **Desktop Applications**
-- Various custom desktop apps for businesses in sectors like inventory management, accounting, and more.
+## 💻 Software Development Expertise
 
-I'm always open to new opportunities and collaborations. Feel free to explore my repositories and contact me if you're interested in any of my projects!
+### Backend Development
+- Laravel, PHP, Python, Django
+- Node.js, REST APIs
+- Database Design & System Architecture
+
+### Frontend Development
+- Vue.js, React, Livewire
+- JavaScript, HTML5, CSS3
+- Tailwind CSS, Bootstrap
+
+### Mobile App Development
+- Flutter & Dart
+- Cross-Platform Android and iOS Applications
+- API Integration & Mobile Backend Systems
+
+### AI & Automation
+- Python-Based Automation
+- AI Agents & LLM Integration
+- Machine Learning & Data Analysis
+- Intelligent Workflow Automation
+- AI-Powered Business Solutions
+
+### Databases
+- MySQL
+- PostgreSQL
+- SQLite
+- MongoDB
+
+### Development & Infrastructure
+- Git & GitHub
+- Linux Server Administration
+- Web Hosting & Deployment
+- RESTful API Development
+- Application Maintenance & Optimization
 
 ---
 
-## 💡 Let's Connect
+## 🏢 KODATA LTD
 
-Feel free to reach out for collaborations, discussions, or if you're looking for advice on web and mobile app development.
+**Technology • Artificial Intelligence • Automation • Software Development**
+
+🌐 **Website:** https://kodataltd.org
+
+KODATA LTD focuses on developing innovative technology solutions that help businesses and organizations grow through software engineering, artificial intelligence, and digital transformation.
+
+### Our Focus Areas
+
+- Custom Software Development
+- AI Agents & Intelligent Automation
+- Business Process Automation
+- Web & Mobile Application Development
+- Machine Learning Solutions
+- Enterprise Management Systems
+- API Development & Systems Integration
+- Digital Transformation & IT Solutions
 
 ---
 
-<!---
-kingfaluk/kingfaluk is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 🚀 Projects & Platforms
+
+### 🌐 Web Applications
+
+**[OPDPOOL](https://www.opdpool.com)**  
+A music and beats streaming platform for discovering and accessing digital audio content.
+
+**[HostHerb](https://www.hostherb.com)**  
+A web hosting and digital infrastructure platform providing hosting solutions for websites and applications.
+
+**[JapanSilkampi](https://www.japansilkampi.com)**  
+An e-commerce platform showcasing Japanese products and merchandise.
+
+**[Waahaug](https://www.waahaug.com)**  
+A community-oriented platform for events, listings, and local services.
+
+### 📱 Mobile Applications
+
+**[RealDatin](https://play.google.com/store/apps/details?id=com.realdatin)**  
+A mobile application for dating, networking, and real-time social interaction.
+
+### 🏫 Education Technology
+
+**Brentwood School Management System**  
+A school administration platform supporting academic management, student records, school operations, and institutional workflows.
+
+**SchoolChat**  
+A Flutter-based school communication application designed to improve interaction between schools, teachers, parents, and students.
+
+### 🖥️ Business Software
+
+Custom desktop and web-based solutions for inventory management, accounting, administration, reporting, and business operations.
+
+---
+
+## 🎯 What I'm Currently Focused On
+
+- Developing intelligent AI agents for real-world business operations.
+- Building AI-powered automation systems.
+- Exploring machine learning and predictive analytics.
+- Integrating generative AI into web and mobile applications.
+- Creating scalable enterprise software.
+- Developing practical digital solutions through KODATA LTD.
+
+---
+
+## 🤝 Let's Collaborate
+
+I'm interested in collaborating with developers, businesses, startups, and organizations working on:
+
+- Artificial Intelligence & AI Agents
+- Business Automation
+- Machine Learning
+- Full-Stack Software Development
+- Flutter Mobile Applications
+- Enterprise Software Solutions
+- Technology Innovation
+
+## 📞 Contact Me
+
+**Kiberu Faluk**  
+**KODATA LTD**
+
+🌐 Website: https://kodataltd.org  
+📧 Email: [kiberufaluk6@gmail.com](mailto:kiberufaluk6@gmail.com)  
+📱 Phone / WhatsApp: [+256 760 031 464](https://wa.me/256760031464)  
+💻 GitHub: [github.com/kingfaluk](https://github.com/kingfaluk)
+
+---
+
+### 💡 My Philosophy
+
+*Building intelligent technology that automates work, solves real-world problems, and empowers businesses through AI and software innovation.*
+
+**AI • Automation • Innovation • Software Engineering**
+
+⭐ Explore my repositories, connect with me, or reach out to discuss your next technology project.
